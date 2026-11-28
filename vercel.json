@@ -1,3 +1,5 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "https://onrender.com" }]
+  "rewrites": [
+    { "source": "/:path*", "destination": "https://onrender.com*" }
+  ]
 }
