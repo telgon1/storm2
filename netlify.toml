@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://onrender.com"
+  status = 200
+  force = true
